@@ -1,0 +1,14 @@
+{
+  "name": "claude-shorts-marketplace",
+  "description": "Claude Shorts – longform-to-shortform video creator",
+  "owner": {
+    "name": "Your Name"
+  },
+  "plugins": [
+    {
+      "name": "shorts",
+      "source": "./",
+      "description": "Interactive longform-to-shortform video creator with Remotion captions, AI scoring, and platform exports"
+    }
+  ]
+}
